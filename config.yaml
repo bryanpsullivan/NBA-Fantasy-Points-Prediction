@@ -1,0 +1,50 @@
+# NBA ML Multi Task SQL - Main Configuration
+
+# Project Settings
+project:
+  name: "NBA ML Multi Task SQL"
+  version: "1.0.0"
+  description: "Multi-branch neural network for NBA predictions"
+
+# Data Configuration
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  parquet_dir: "data/parquet"
+  cache_dir: "data/cache"
+
+# Model Configuration
+model:
+  save_dir: "models/saved"
+  checkpoint_dir: "models/checkpoints"
+  export_dir: "models/exports"
+
+# Training Parameters
+training:
+  batch_size: 32
+  learning_rate: 0.0001
+  num_epochs: 100
+  early_stopping_patience: 35
+  validation_split: 0.2
+
+# Architecture
+architecture:
+  branch_hidden_size: 64
+  combined_hidden_size: 128
+  dropout: 0.12
+  use_attention: true
+
+# Logging
+logging:
+  level: "INFO"
+  log_dir: "outputs/logs"
+  save_logs: true
+
+# NBA API Settings
+nba_api:
+  timeout: 60
+  retry_attempts: 3
+  seasons:
+    - "2022-23"
+    - "2023-24" 
+    - "2024-25"

@@ -1,0 +1,117 @@
+{
+  "standard_player_id": {
+    "num_embeddings": 570,
+    "embedding_dim": 20,
+    "max_len": 20
+  },
+  "standard_team_id": {
+    "num_embeddings": 31,
+    "embedding_dim": 9,
+    "max_len": 20
+  },
+  "standard_player_position": {
+    "num_embeddings": 9,
+    "embedding_dim": 7,
+    "max_len": 20
+  },
+  "standard_season": {
+    "num_embeddings": 2,
+    "embedding_dim": 5,
+    "max_len": 20
+  },
+  "standard_game_id": {
+    "num_embeddings": 1315,
+    "embedding_dim": 24,
+    "max_len": 20
+  },
+  "standard_game_type": {
+    "num_embeddings": 5,
+    "embedding_dim": 6,
+    "max_len": 20
+  },
+  "is_home_game": {
+    "num_embeddings": 2,
+    "embedding_dim": 5,
+    "max_len": 20
+  },
+  "standard_vs_team_id": {
+    "num_embeddings": 31,
+    "embedding_dim": 9,
+    "max_len": 20
+  },
+  "standard_game_day_bucket": {
+    "num_embeddings": 8,
+    "embedding_dim": 7,
+    "max_len": 20
+  },
+  "standard_game_date_dayofweek": {
+    "num_embeddings": 8,
+    "embedding_dim": 7,
+    "max_len": 20
+  },
+  "standard_game_date_month": {
+    "num_embeddings": 9,
+    "embedding_dim": 7,
+    "max_len": 20
+  },
+  "standard_game_time_bucket": {
+    "num_embeddings": 2,
+    "embedding_dim": 5,
+    "max_len": 20
+  },
+  "ref_1_id": {
+    "num_embeddings": 52,
+    "embedding_dim": 11,
+    "max_len": 20
+  },
+  "ref_2_id": {
+    "num_embeddings": 70,
+    "embedding_dim": 12,
+    "max_len": 20
+  },
+  "ref_3_id": {
+    "num_embeddings": 77,
+    "embedding_dim": 12,
+    "max_len": 20
+  },
+  "inactive_context_ids": {
+    "num_embeddings": 394,
+    "embedding_dim": 18,
+    "max_len": 20
+  },
+  "standard_last_game_id": {
+    "num_embeddings": 1307,
+    "embedding_dim": 24,
+    "max_len": 20
+  },
+  "last_game_home_team_id": {
+    "num_embeddings": 32,
+    "embedding_dim": 10,
+    "max_len": 20
+  },
+  "last_game_visitor_team_id": {
+    "num_embeddings": 32,
+    "embedding_dim": 10,
+    "max_len": 20
+  },
+  "standard_home_team_id": {
+    "num_embeddings": 32,
+    "embedding_dim": 10,
+    "max_len": 20
+  },
+  "standard_visitor_team_id": {
+    "num_embeddings": 32,
+    "embedding_dim": 10,
+    "max_len": 20
+  },
+  "natl_tv_broadcaster_abbreviation": {
+    "num_embeddings": 15,
+    "embedding_dim": 8,
+    "max_len": 20
+  },
+  "series_leader": {
+    "num_embeddings": 33,
+    "embedding_dim": 10,
+    "max_len": 20
+  }
+}

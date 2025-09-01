@@ -1,0 +1,17 @@
+{
+  "1": 1,
+  "2": 2,
+  "3": 3,
+  "4": 4,
+  "5": 5,
+  "6": 6,
+  "7": 7,
+  "early_playoffs": 8,
+  "early_regular": 9,
+  "late_playoffs": 10,
+  "late_regular": 11,
+  "mid_regular": 12,
+  "offseason": 13,
+  "pre_season": 14,
+  "PAD": 0
+}

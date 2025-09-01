@@ -1,0 +1,11 @@
+{
+  "1": 1,
+  "2": 2,
+  "3": 3,
+  "4": 4,
+  "in_season": 5,
+  "play_in": 6,
+  "post_season": 7,
+  "regular_season": 8,
+  "PAD": 0
+}

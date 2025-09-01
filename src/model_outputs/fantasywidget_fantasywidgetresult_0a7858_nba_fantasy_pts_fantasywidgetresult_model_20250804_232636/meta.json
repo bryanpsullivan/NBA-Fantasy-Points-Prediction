@@ -1,0 +1,6 @@
+{
+  "model_key": "fantasywidget_fantasywidgetresult_0a7858_nba_fantasy_pts_fantasywidgetresult",
+  "target_variable": "nba_fantasy_pts_fantasywidgetresult",
+  "model_type": "regression",
+  "trained_on_rows": 82226
+}
